@@ -1,0 +1,7 @@
+{"input":"5\n++X\n--X\nX++\n++X\n--X\n","expected":"1\n"}
+{"input":"1\n++X\n","expected":"1\n"}
+{"input":"1\nX--\n","expected":"-1\n"}
+{"input":"6\n++X\n++X\nX++\nX++\n++X\nX++\n","expected":"6\n"}
+{"input":"5\n--X\nX--\n--X\nX--\n--X\n","expected":"-5\n"}
+{"input":"4\n++X\n--X\nX--\nX++\n","expected":"0\n"}
+{"input":"8\nX++\n--X\n++X\nX--\nX++\nX++\n--X\n++X\n","expected":"2\n"}
